@@ -1,3 +1,4 @@
-Uno de los puntos destacables del equipo de trabajo es la comunicación constante tanto mediante el grupo de WhatsApp como por Discord donde realizábamos las reuniones. Otro, y que consideramos fundamental, es el trabajo en equipo y la ayuda de cada uno hacía su compañero de trabajo que podía tener dudas y/o inconvenientes en la resolución de sus tareas. Es un equipo muy solidario, en el que siempre todos están disponibles para colaborar así como también para cumplir con lo que le corresponde.
+Uno de los puntos destacables del equipo de trabajo es la comunicación constante tanto mediante el grupo de WhatsApp como por Discord donde realizábamos las reuniones. Otro, y que consideramos fundamental, es el trabajo en equipo y la ayuda de cada uno hacía su compañero de trabajo que podía tener dudas y/o inconvenientes en la resolución de sus tareas. 
+Es un equipo muy solidario, en el que siempre todos están disponibles para colaborar así como también para cumplir con lo que le corresponde.
 ## Link al tablero de ideas:
 https://ideaboardz.com/for/VALORACI%C3%93N%20FINAL%20MODULO%201%20TSDWAD/4601148
